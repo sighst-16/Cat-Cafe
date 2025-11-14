@@ -1,0 +1,51 @@
+/* Загальні стилі для всього сайту */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:#d48aeb;
+}
+
+header {
+    background-color:#b8b1ba ;
+    color: violet;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+header nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    padding: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #b8b1ba;
+    color: white;
+}
+
+/* Стилі для заголовків */
+h1, h2 {
+    color: #4c494d;
+}
+
+.center {
+	display: flex;
+	justify-content: center;
+	gap: 20px;
+}
